@@ -1,4 +1,4 @@
-<h2>**연습** !</h2>
+<h1>연습!</h1>
 <details>
 <summary><h3>🙌&nbsp;&nbsp;커밋유형지정</h3></summary>
 
