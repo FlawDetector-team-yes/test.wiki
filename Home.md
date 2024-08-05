@@ -1,4 +1,4 @@
-<h1>연습!</h1>
+<h1 style="fontWeight:bold">연습!</h1>
 <details>
 <summary><h3>🙌&nbsp;&nbsp;커밋유형지정</h3></summary>
 
